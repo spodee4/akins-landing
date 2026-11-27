@@ -110,7 +110,7 @@
 
   <div class="util">
     <span>Family-owned in Central &amp; Eastern Washington <span class="hide-sm">since 1963</span></span>
-    <span>Prices good <b id="utilWeek">Wed Nov 18 through Nov 26</b> &middot; <a href="weekly-ad.html">See the ad</a></span>
+    <span>Prices good <b id="utilWeek">Fri Nov 27 through Tue Dec 1</b> &middot; <a href="weekly-ad.html">See the ad</a></span>
   </div>
 
   <nav class="nav" id="nav">
@@ -131,7 +131,7 @@
   <div class="page-header">
     <div class="eyebrow">Weekly ad</div>
     <h1>This week's deals</h1>
-    <p>Prices good <span id="pageWeek">Wed Nov 18 through Nov 26</span>. Pick your store to see its ad.</p>
+    <p>Prices good <span id="pageWeek">Fri Nov 27 through Tue Dec 1</span>. Pick your store to see its ad.</p>
   </div>
 
   <div class="wrap">
@@ -256,8 +256,8 @@
     wed.setDate(now.getDate() - ((day + 4) % 7));
     let tue = new Date(wed);
     tue.setDate(wed.getDate() + 6);
-    // PRINTED dates win when the printed ad runs longer than Wed-Tue (Thanksgiving ad 2026: Nov 18-26).
-    const PRINTED = { start: new Date(2026, 10, 18), end: new Date(2026, 10, 26, 23, 59, 59) };
+    // PRINTED dates win when the printed ad does not run Wed-Tue (Post-Thanksgiving ad 2026: Fri Nov 27 - Tue Dec 1).
+    const PRINTED = { start: new Date(2026, 10, 27), end: new Date(2026, 11, 1, 23, 59, 59) };
     if (now >= PRINTED.start && now <= PRINTED.end) { wed = PRINTED.start; tue = PRINTED.end; }
     const fmt = d => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
     document.getElementById('adDate').textContent = `${fmt(wed)} — ${fmt(tue)}`;

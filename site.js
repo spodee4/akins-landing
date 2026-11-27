@@ -11,8 +11,8 @@
 
   // Ad week runs Wednesday through Tuesday (local time), same rule as the weekly ad page.
   const now = new Date();
-  // PRINTED dates win when the printed ad runs longer than Wed-Tue (Thanksgiving ad 2026: Nov 18-26).
-  const PRINTED = { start: new Date(2026, 10, 18), end: new Date(2026, 10, 26, 23, 59, 59) };
+  // PRINTED dates win when the printed ad does not run Wed-Tue (Post-Thanksgiving ad 2026: Fri Nov 27 - Tue Dec 1).
+  const PRINTED = { start: new Date(2026, 10, 27), end: new Date(2026, 11, 1, 23, 59, 59) };
   let wed = new Date(now);
   wed.setDate(now.getDate() - ((now.getDay() + 4) % 7));
   let tue = new Date(wed);
@@ -21,7 +21,7 @@
   const fmt = d => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
   const week = `${fmt(wed)} – ${fmt(tue)}`;
   const inPrinted = now >= PRINTED.start && now <= PRINTED.end;
-  const sentence = inPrinted ? `Wed ${fmt(wed)} through ${fmt(tue)}` : `Wed ${fmt(wed)} through Tue ${fmt(tue)}`;
+  const sentence = inPrinted ? `Fri ${fmt(wed)} through Tue ${fmt(tue)}` : `Wed ${fmt(wed)} through Tue ${fmt(tue)}`;
   ['utilWeek', 'pageWeek'].forEach(id => { const el = document.getElementById(id); if (el) el.textContent = sentence; });
   const hw = document.getElementById('heroWeek'); if (hw) hw.textContent = week;
 
