@@ -1,0 +1,53 @@
+{
+  "created_at": "2026-12-17T23:41:09Z",
+  "input_bytes": 5817801,
+  "input_path": "/Users/johnakinsii/Desktop/Akins-Christmas-Digital-Deals-2026-12-17/SHOPPER-FLYER-GOLDENDALE-398-CHRISTMAS-MEMBER-DEALS-2026.pdf",
+  "kind": "pdf",
+  "notes": [
+    "re-encoded 24 image(s), resampled 24 mask(s), kept 0 original, skipped 0"
+  ],
+  "output_bytes": 360064,
+  "output_path": "/Users/johnakinsii/projects/akins-landing/member-savings/goldendale.pdf",
+  "params": {
+    "img_max_edge": 1280,
+    "jpeg_quality": 72,
+    "pdf_jpeg_quality": 60,
+    "pdf_max_color_shift": 8,
+    "pdf_min_tile_ssim": 0.75,
+    "pdf_ppi": 100
+  },
+  "preset": "email",
+  "proof": {
+    "after_bytes": 360064,
+    "before_bytes": 5817801,
+    "floor": 0.75,
+    "max_color_shift_allowed": 8,
+    "max_tile_color_shift": 2.16,
+    "pages": [
+      {
+        "color_shift": 1.52,
+        "page": 1,
+        "ssim": 0.9934,
+        "worst_tile": 0.9277
+      },
+      {
+        "color_shift": 2.16,
+        "page": 2,
+        "ssim": 0.9933,
+        "worst_tile": 0.9188
+      }
+    ],
+    "render_dpi": 100,
+    "saved_pct": 93.81,
+    "worst_page_mean_ssim": 0.9933,
+    "worst_tile_ssim": 0.9188
+  },
+  "ratio": 0.0619,
+  "saved_bytes": 5457737,
+  "saved_pct": 93.81,
+  "sha256_in": "a44fcbd4316a67bf40238914d23bc66af25f857f3c6bf0347b47063449213315",
+  "sha256_out": "6c6028ca868ce71e9e565d7674a61eeb9a901cb5cdca9f87c221946682b23288",
+  "skipped": false,
+  "tool": "atlas_utils.compress",
+  "version": "1.4.0"
+}

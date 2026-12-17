@@ -1,0 +1,53 @@
+{
+  "created_at": "2026-12-17T23:41:10Z",
+  "input_bytes": 5059387,
+  "input_path": "/Users/johnakinsii/Desktop/Akins-Christmas-Digital-Deals-2026-12-17/SHOPPER-FLYER-ZONE1-QUINCY-OROVILLE-SOAPLAKE-RITZVILLE-CHRISTMAS-MEMBER-DEALS-2026.pdf",
+  "kind": "pdf",
+  "notes": [
+    "re-encoded 19 image(s), resampled 19 mask(s), kept 0 original, skipped 0"
+  ],
+  "output_bytes": 336172,
+  "output_path": "/Users/johnakinsii/projects/akins-landing/member-savings/quincy.pdf",
+  "params": {
+    "img_max_edge": 1280,
+    "jpeg_quality": 72,
+    "pdf_jpeg_quality": 60,
+    "pdf_max_color_shift": 8,
+    "pdf_min_tile_ssim": 0.75,
+    "pdf_ppi": 100
+  },
+  "preset": "email",
+  "proof": {
+    "after_bytes": 336172,
+    "before_bytes": 5059387,
+    "floor": 0.75,
+    "max_color_shift_allowed": 8,
+    "max_tile_color_shift": 2.91,
+    "pages": [
+      {
+        "color_shift": 2.91,
+        "page": 1,
+        "ssim": 0.9944,
+        "worst_tile": 0.9384
+      },
+      {
+        "color_shift": 1.31,
+        "page": 2,
+        "ssim": 0.9941,
+        "worst_tile": 0.9215
+      }
+    ],
+    "render_dpi": 100,
+    "saved_pct": 93.36,
+    "worst_page_mean_ssim": 0.9941,
+    "worst_tile_ssim": 0.9215
+  },
+  "ratio": 0.0664,
+  "saved_bytes": 4723215,
+  "saved_pct": 93.36,
+  "sha256_in": "79beb0a4442fa654eab531b005e4f3106947d33de3307c49bef863c6c8305692",
+  "sha256_out": "9935049fa051b145e7ed27fb1b77d1cd4243bcd0d1d4f4e77094cf312fe7f5db",
+  "skipped": false,
+  "tool": "atlas_utils.compress",
+  "version": "1.4.0"
+}
